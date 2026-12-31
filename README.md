@@ -153,14 +153,6 @@
   </tr>
 </table>
 
-<p>
-  <img src="https://streak-stats.demolab.com?user=kanxey&background=faf6eb&border=181818&stroke=181818&ring=ff4d2e&fire=ff4d2e&currStreakNum=181818&sideNums=181818&currStreakLabel=ff4d2e&sideLabels=181818&dates=364752&border_radius=12" alt="KanxeY GitHub Streak Stats" />
-</p>
-
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kanxey&bg_color=faf6eb&color=181818&line=ff4d2e&point=181818&area=true&area_color=ffe14d&hide_border=false&custom_title=KanxeY%20Contribution%20Activity" alt="KanxeY Contribution Activity Graph" width="100%" />
-</p>
-
 </div>
 
 ---
