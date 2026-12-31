@@ -144,11 +144,11 @@
 
 <table>
   <tr>
-    <td width="54%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api?username=kanxey&show_icons=true&hide_border=false&bg_color=faf6eb&title_color=181818&text_color=181818&icon_color=ff4d2e&border_color=181818&border_radius=12" alt="KanxeY GitHub Stats" width="100%" />
+    <td width="51%" align="center" valign="middle">
+      <img src="./stats-card.svg" alt="KanxeY GitHub Stats" width="100%" />
     </td>
-    <td width="46%" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanxey&layout=compact&hide_border=false&bg_color=fff8dc&title_color=181818&text_color=181818&border_color=181818&border_radius=12" alt="KanxeY Top Languages" width="100%" />
+    <td width="49%" align="center" valign="middle">
+      <img src="./langs-card.svg" alt="KanxeY Top Languages" width="100%" />
     </td>
   </tr>
 </table>
